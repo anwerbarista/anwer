@@ -1,0 +1,90 @@
+header{
+    margin: 10px
+}
+.header{
+    display: flex;
+   background-color: #333;
+    color: white;
+    text-align: center;
+    align-items: center;
+}
+.logo{
+    height: 125px;
+    margin-left: 25px;
+}
+.nav{
+    margin-left: 150px;
+    padding: 10px;
+    display: flex;
+}
+li{
+    list-style: none;
+    margin-left: 100px;
+}
+a{
+    text-decoration: none;
+    color: #fa9e26;
+    transition: .3s;
+}
+.hero{
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    margin: 10px;
+    padding: 50px 20px;
+}
+.hero-img{
+    height: 200px;
+    border-radius: 20%;
+}
+.hero-text{
+    margin-top: 10px;
+    margin-right: 100px;
+}
+h1{
+    color: #f79c24;
+}
+h5{
+    color: aquamarine;
+}
+p{
+    color: #f5bb3f;
+}
+.btn{
+    background-color: #f5814b;
+    border: palegreen;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.about{
+    padding: 15px 10px;
+    margin: 10px;
+    text-align: center;
+    color: white;
+    background-color: #333;
+}
+.conect{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    margin: 10px;
+    padding: 50px 20px;
+}
+.gallery{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    margin: 10px;
+    padding: 50px 20px;
+    align-items: center;
+}
+.gallery-img{
+    height: 200px;
+    margin: 10px;
+    border-radius: 25px;
+}
